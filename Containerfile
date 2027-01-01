@@ -1,5 +1,5 @@
 # Base images are pinned to a version and digest for reproducible builds; Dependabot updates them
-FROM rust:1.99-trixie@sha256:8a4e90c7946b74626488b1446f712c0fe0ed1a596cbd3d871684bc9c5433ae07 AS builder
+FROM rust:1.101-trixie@sha256:5acc77a1b13f4770295cabb9bec92ad15fea1f773af2e468a26af954b2fb31be AS builder
 WORKDIR /usr/src/app
 
 COPY . .
